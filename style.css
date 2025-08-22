@@ -9,19 +9,17 @@
 
 :root {
   --pimary_color: #fff;
-  --secondary_color: #E78016;
+  --secondary_color: #e78016;
   --black_color: #000;
   --pra_color: #636763;
-  --bg_color: #7E007E;
-  --chid_box_bg_color: #F1F1F1;
-
+  --bg_color: #7e007e;
+  --chid_box_bg_color: #f1f1f1;
 }
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  max-width: 700.12px;
+  max-width: 100%;
   margin: 0 auto;
-
 }
 
 .section_head_items {
@@ -48,7 +46,6 @@ a {
   color: var(--pimary_color);
   text-decoration: none;
   font-size: 12px;
-
 }
 
 /* this is header area  */
@@ -57,7 +54,6 @@ header {
   text-align: center;
   color: var(--pimary_color);
   margin-bottom: -7.5px;
-
 }
 
 header h1 {
@@ -121,7 +117,6 @@ header h1 {
 
 .carousel-item {
   height: 300px;
-
 }
 
 .img_title {
@@ -141,7 +136,6 @@ header h1 {
   justify-content: center;
   align-items: center;
   background-color: rgba(0, 0, 0, 0.2);
-
 }
 
 .img_title_box h4 {
@@ -160,7 +154,6 @@ header h1 {
   width: 90%;
   margin: 0 auto;
   text-align: center;
-
 }
 
 .about_me {
@@ -189,7 +182,6 @@ header h1 {
   padding: 5px 0;
   background-color: var(--bg_color);
   color: var(--pimary_color);
-
 }
 
 .icon_box h5,
@@ -197,9 +189,8 @@ h6 {
   font-size: 10px;
   color: var(--black_color);
   font-weight: 600;
-  line-height: .5;
+  line-height: 0.5;
 }
-
 
 /* car box stylign  */
 .car_box {
@@ -210,8 +201,6 @@ h6 {
   justify-content: center;
   grid-gap: 5px;
   margin: 0 auto;
-
-
 }
 
 .child_car_box {
@@ -237,20 +226,19 @@ h6 {
 }
 
 .child_car_box p {
-  font-size: .5rem;
+  font-size: 0.5rem;
   color: var(--pra_color);
-
 }
 
 .child_car_box a {
-  font-size: .5rem;
+  font-size: 0.5rem;
   color: var(--pimary_color);
   font-weight: 400;
   margin: 0 0 10px;
 }
 
 .happy_cm {
-  grid-column: 1/span 3;
+  grid-column: 1 / span 3;
 }
 
 .happy_cm p {
@@ -261,7 +249,7 @@ h6 {
 }
 
 .last_container {
-  background-color: #2D2E4C;
+  background-color: #2d2e4c;
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   justify-content: space-around;
@@ -269,14 +257,12 @@ h6 {
   grid-gap: 10px;
   margin: 30px 0 0;
   padding: 5px 10px;
-
 }
 
 .content {
   color: var(--pimary_color);
   margin: 10px auto;
   width: 80%;
-
 }
 
 .content:nth-child(3) {
@@ -284,10 +270,7 @@ h6 {
 }
 
 .content:nth-child(4) {
-
   grid-column: 4/ 6;
-
-
 }
 
 .follow_icon {
@@ -308,13 +291,12 @@ h6 {
 
 .img_gallary {
   display: flex;
- flex-wrap: wrap;
- }
+  flex-wrap: wrap;
+}
 
 .content img {
   width: 40px;
   margin: 5px 5px 0px 0;
-
 }
 
 .content p {
@@ -328,22 +310,21 @@ h6 {
   width: 60%;
   outline: none;
   color: var(--black_color);
-  padding: 0 4px ;
-
+  padding: 0 4px;
 }
 
 .singup {
   width: 20%;
   background-color: var(--secondary_color);
   font-size: 10px;
-  padding:  3px 4px;
+  padding: 3px 4px;
   border-radius: 1px;
   text-transform: uppercase;
 }
-span{
+span {
   font-size: 10px;
 }
-.footer{
+.footer {
   background-color: #333;
   text-align: center;
   color: var(--pimary_color);
